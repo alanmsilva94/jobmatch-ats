@@ -3,6 +3,8 @@
 > Cole a descrição da vaga e o seu currículo. O JobMatch calcula o percentual de match, mostra as palavras-chave encontradas e as que faltam e gera uma versão **ATS friendly** do currículo, pronta para exportar em PDF, .docx ou TXT.
 > Feito com **HTML, CSS e JavaScript puros**: sem framework, sem build e sem back-end. Nada sai do seu navegador.
 
+### Como foi construído — Desenvolvido com assistência de IA generativa. Eu defini o objetivo, as funcionalidades e as regras — por exemplo, a regra de nunca inventar experiência no currículo foi decisão minha — revisei o código gerado e testei as funcionalidades antes de publicar.
+
 **🔗 Aplicação publicada:** https://alanmsilva94.github.io/jobmatch-ats/ · **Repositório:** https://github.com/alanmsilva94/jobmatch-ats
 
 ![Análise do exemplo no tema claro](docs/screenshots/analise-claro.png)
